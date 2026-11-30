@@ -4,6 +4,8 @@
 
 ### DeadLetterQueue <a name="DeadLetterQueue" id="@gemeentenijmegen/aws-constructs.DeadLetterQueue"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 #### Initializers <a name="Initializers" id="@gemeentenijmegen/aws-constructs.DeadLetterQueue.Initializer"></a>
 
 ```typescript
@@ -150,6 +152,8 @@ public readonly dlq: Queue;
 
 ### ErrorMonitoringAlarm <a name="ErrorMonitoringAlarm" id="@gemeentenijmegen/aws-constructs.ErrorMonitoringAlarm"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 #### Initializers <a name="Initializers" id="@gemeentenijmegen/aws-constructs.ErrorMonitoringAlarm.Initializer"></a>
 
 ```typescript
@@ -284,6 +288,8 @@ The tree node.
 
 
 ### GemeenteNijmegenVpc <a name="GemeenteNijmegenVpc" id="@gemeentenijmegen/aws-constructs.GemeenteNijmegenVpc"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 #### Initializers <a name="Initializers" id="@gemeentenijmegen/aws-constructs.GemeenteNijmegenVpc.Initializer"></a>
 
@@ -423,6 +429,8 @@ public readonly vpc: IVpc;
 
 
 ### QueueWithDlq <a name="QueueWithDlq" id="@gemeentenijmegen/aws-constructs.QueueWithDlq"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A reusable SQS queue with an associated dead-letter queue (DLQ).
 
